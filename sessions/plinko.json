@@ -1,0 +1,30 @@
+{
+  "server_seed": "bed4d9577de572ef38e4bab1ac822d231bb095e22aba9372895122c78ccb0862",
+  "client_seed": "pfauditrainbet01",
+  "commitment": "2f8ab5f65aacd9310fc30d55ea33782fa5f584ba855bc9fc322b211ef1fa2d47",
+  "checkpoints": [
+    {
+      "after_rounds": 0,
+      "next_nonce": 0
+    },
+    {
+      "after_rounds": 1,
+      "next_nonce": 24
+    },
+    {
+      "after_rounds": 788,
+      "next_nonce": 811
+    },
+    {
+      "after_rounds": 2227,
+      "next_nonce": 2250
+    }
+  ],
+  "missing_nonces": [
+    [
+      1,
+      23
+    ]
+  ],
+  "rotation_observed": true
+}

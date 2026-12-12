@@ -1,0 +1,282 @@
+{
+  "title": "Rainbet Plinko | ProvablyFair.org",
+  "as_of": "2026-12-12",
+  "version": "1.0.0",
+  "algorithm": "SHA-256",
+  "excluded": [
+    "manifest.json",
+    "SHA256SUMS.txt"
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 34,
+      "sha256": "a1fcb27dda36a47d7493b3c705d087447d074a3573c76fd4c334fd77f1fbae66",
+      "role": "repository"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 156,
+      "sha256": "bec2dd9b1c9f76119ae844e190652c6a24095001ca1b6a7261b784847f8c1449",
+      "role": "repository"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1940,
+      "sha256": "94e4ea7fc407456ad07588f4df728836e699038436e1aa6dee8387c9fb07408e",
+      "role": "repository"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5631,
+      "sha256": "32e39401e5a9142fad4ec84e514450639363b6ae08ec731977e2b94bc31cf7c1",
+      "role": "documentation"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 11339,
+      "sha256": "28b0b1a114def2ae7f932b5bc85c57ef24505f7b474862f84f8b7a5f2c6acb59",
+      "role": "documentation"
+    },
+    {
+      "path": "analysis/history.json",
+      "bytes": 4012,
+      "sha256": "981abbd1fc95ad670a88c85a5e53520acc11bad3151f2c146db06990d32fa9d5",
+      "role": "derived"
+    },
+    {
+      "path": "analysis/replay.json",
+      "bytes": 5141,
+      "sha256": "2a9147367f09456458074397d65175396c7ae2d0d50b96a42e12ee2e6d24e695",
+      "role": "derived"
+    },
+    {
+      "path": "analysis/report.md",
+      "bytes": 6888,
+      "sha256": "add08a98a1a49f0256c12ee28a7201c828925093de0dea80814b0793d8a75c76",
+      "role": "derived"
+    },
+    {
+      "path": "analysis/returns.csv",
+      "bytes": 5775,
+      "sha256": "39149c3f4f5e493554a179d2804a4685ba29aefc97e4a39aba74f4c8a8bcb4ed",
+      "role": "derived"
+    },
+    {
+      "path": "analysis/returns.json",
+      "bytes": 23822,
+      "sha256": "1609d55973986cf7e62b593fe2c3d5b236a91f08e116e2bbabaa91a80c52960a",
+      "role": "derived"
+    },
+    {
+      "path": "claims/claims.md",
+      "bytes": 6737,
+      "sha256": "09c2cdf2ef1517a059ce14ec4865ceea8c266a57223e136ca74af792d9282083",
+      "role": "documentation"
+    },
+    {
+      "path": "evidence/README.md",
+      "bytes": 6887,
+      "sha256": "8fa59fa23a09bbb077d011303683086b763b23c01625c73079b19f63b199a5af",
+      "role": "documentation"
+    },
+    {
+      "path": "evidence/history/README.md",
+      "bytes": 10807,
+      "sha256": "3340f48de8427317fb4e32ccfa4997dd4b4aded2bbea61e3cfd1f7eecf4dbfda",
+      "role": "documentation"
+    },
+    {
+      "path": "evidence/history/launch.json",
+      "bytes": 4681,
+      "sha256": "6ba8f15fd244668990bb76e9ee1d384610152dfbf832131e531f63e92b945fce",
+      "role": "input"
+    },
+    {
+      "path": "evidence/history/public-records.json",
+      "bytes": 5235,
+      "sha256": "72bc4c3a7dd1da2a6ba41ea856d98c0795b167e49d6782121f10fd5b40566358",
+      "role": "input"
+    },
+    {
+      "path": "evidence/screenshots/description.png",
+      "bytes": 455536,
+      "sha256": "ef0b0ed5c3dd4c5a3cdd2210002e29fbd79e6a05a50cd33ad9cc144f33328c47",
+      "role": "input"
+    },
+    {
+      "path": "evidence/screenshots/instructions.jpg",
+      "bytes": 18337,
+      "sha256": "7c7d5b59b3bdca4187b1b9f5097763679ef53e0368c09c26f52a7fb670574873",
+      "role": "input"
+    },
+    {
+      "path": "evidence/screenshots/lucky-wins.png",
+      "bytes": 456034,
+      "sha256": "1c0205ef71db70162d6743e122af271310b9975768502c3ce82aacaecd3b8aa9",
+      "role": "input"
+    },
+    {
+      "path": "evidence/screenshots/metadata.json",
+      "bytes": 2082,
+      "sha256": "54806f6fb44f2e4fb913df91915c4d902918419eacb12f7eed8d1dbb25cc5efa",
+      "role": "input"
+    },
+    {
+      "path": "evidence/screenshots/rules.png",
+      "bytes": 350652,
+      "sha256": "2e5e9139582a00297b9e9165577a8c4c8a89f58a02d663d637ae01eaab537d3b",
+      "role": "input"
+    },
+    {
+      "path": "evidence/screenshots/tooltip.jpg",
+      "bytes": 23567,
+      "sha256": "8edd323d63714287c4978273ff8311ad97bcb2388fb57290df800a59c27f9098",
+      "role": "input"
+    },
+    {
+      "path": "evidence/sources.json",
+      "bytes": 7811,
+      "sha256": "8fea62560a62261e53c0b1d44c92e23eb4c20c77c926ad53b0aa337bbd766119",
+      "role": "source_index"
+    },
+    {
+      "path": "evidence/verifier/plinko-published.ts.txt",
+      "bytes": 10214,
+      "sha256": "92ee5d39a6f78541b42ea7c358ddc2f379993542d9e91a2d770356987aea064e",
+      "role": "input"
+    },
+    {
+      "path": "normalized/configurations.json",
+      "bytes": 10819,
+      "sha256": "8f232ce5cf18bd241dc6805ced4a8c52e80112fb458bed34b215ee79da07d486",
+      "role": "derived"
+    },
+    {
+      "path": "normalized/rounds.ndjson",
+      "bytes": 391570,
+      "sha256": "f3c54c2724e50627600f653312a8628197199225b28fd23064d727a3777ba05a",
+      "role": "derived"
+    },
+    {
+      "path": "package.json",
+      "bytes": 549,
+      "sha256": "34b8ca558b09205252f82e8242944126c8b37c0ba7df484d08bdb86f7cd227fc",
+      "role": "reproduction"
+    },
+    {
+      "path": "raw/events.ndjson",
+      "bytes": 406870,
+      "sha256": "a26c3f26015bdb60f13f8b4aa7db0419d6dbab995c1f1e8a2dd7649c240c5676",
+      "role": "input"
+    },
+    {
+      "path": "raw/game-code/095qsbg782oet.js.txt",
+      "bytes": 45328,
+      "sha256": "87584a96dce858138d3995c12482f13a4a04d0a528916078f78fab3387b1a424",
+      "role": "input"
+    },
+    {
+      "path": "raw/game-code/2uiwtfi377v2_.js.txt",
+      "bytes": 13512,
+      "sha256": "dc2c90697c08b2f88ec67f51926679b8767b7c7e6d629f38a397daf0e880d6fb",
+      "role": "input"
+    },
+    {
+      "path": "raw/game-code/3y82mfbz73fkf.js.txt",
+      "bytes": 25506,
+      "sha256": "143c1e2d631a9e54cf2e13b142a3c10eaf9ee9fa08a9e571558cec71b3fdd6d3",
+      "role": "input"
+    },
+    {
+      "path": "raw/game-code/captures.json",
+      "bytes": 921,
+      "sha256": "99902a906899737a5e11ac049ad3a072d8fcb4b75cf35582c7965488c1f39ca2",
+      "role": "input"
+    },
+    {
+      "path": "raw/game-description.txt",
+      "bytes": 401,
+      "sha256": "0ad9837d32e3e02b23051e14b550379b10de0c3636bac1ee7d99e7bea2e45fb5",
+      "role": "input"
+    },
+    {
+      "path": "raw/rules.txt",
+      "bytes": 714,
+      "sha256": "4e15d8eb80c08d9d8df1d40fe5c26082cfa8900c15b800f9c5a611c834d594b4",
+      "role": "input"
+    },
+    {
+      "path": "raw/ui-tables.json",
+      "bytes": 3209,
+      "sha256": "5d8c5df890554924d82f6fcdf5d08e03c4a0016a4bc8fa1c7f48513d87b0ee04",
+      "role": "input"
+    },
+    {
+      "path": "sessions/README.md",
+      "bytes": 5589,
+      "sha256": "5cf5127041dd3aaadcdc292f8c8e3cbb6856a1a8a305b83e813af81bb221341e",
+      "role": "documentation"
+    },
+    {
+      "path": "sessions/archive.json",
+      "bytes": 1069,
+      "sha256": "46e45b838c9fb8362dd99a6a3296962a0651d6fc29baeeece6685d1b8eac9324",
+      "role": "input"
+    },
+    {
+      "path": "sessions/plinko.json",
+      "bytes": 569,
+      "sha256": "838af5fa5b1cf63112b9883761e19d1c55265ee748498ba80d6e2733b065d12d",
+      "role": "input"
+    },
+    {
+      "path": "source/independent/check.py",
+      "bytes": 7142,
+      "sha256": "4fa2c85ab8d2e716cd5bb2d1ad76366aeaf0da370224707b61d700093ac7ee81",
+      "role": "reproduction"
+    },
+    {
+      "path": "source/independent/check_history.py",
+      "bytes": 11180,
+      "sha256": "79559a535d6e769179b1a24aff4c3161608e0d5f4b08a1463aa070b21c90a46f",
+      "role": "reproduction"
+    },
+    {
+      "path": "source/independent/inputs.py",
+      "bytes": 7354,
+      "sha256": "e8f139e5e259e7a7de5aa26ced9f9c041f08861251a4c37c622b54bed2b0e18d",
+      "role": "reproduction"
+    },
+    {
+      "path": "source/independent/inventory.py",
+      "bytes": 5412,
+      "sha256": "ad2ff518d039a671775bb664a4d14088dbf5975220e03d5735b8893f2099fa42",
+      "role": "reproduction"
+    },
+    {
+      "path": "source/independent/project_plinko.py",
+      "bytes": 5855,
+      "sha256": "2624b08cba18e6d2738168a26b510f17f49dc0d868705d5ef3727411f903211e",
+      "role": "reproduction"
+    },
+    {
+      "path": "source/independent/replay.py",
+      "bytes": 8244,
+      "sha256": "c42ef49f3dc06b530947b97a374c545c2d7341b091438e9c98c34cbeeab1882f",
+      "role": "reproduction"
+    },
+    {
+      "path": "source/independent/returns.py",
+      "bytes": 15468,
+      "sha256": "fff3faa4039db217b1182e3c11c52227171ab7c7e1b049565b6c4678365c3e2a",
+      "role": "reproduction"
+    },
+    {
+      "path": "source/verifier/check.mjs",
+      "bytes": 8325,
+      "sha256": "066c24b83f7ef70e2463d1727662b0d839bf2085288d5534ca7a7879be5ed74b",
+      "role": "reproduction"
+    }
+  ]
+}

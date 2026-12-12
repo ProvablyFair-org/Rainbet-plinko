@@ -1,0 +1,89 @@
+{
+  "reviewed": "2026-12-12",
+  "scope": "First dated public announcement found and one historical payout. The first deployment of the measured odds remains unknown.",
+  "announcement": {
+    "url": "https://t.me/Rainbetcom/310",
+    "embed": "https://t.me/Rainbetcom/310?embed=1&mode=tme",
+    "published_utc": "2025-07-22T15:03:01Z",
+    "text": "Plinko just got a serious upgrade. Auto bet is in, Rain mode is live"
+  },
+  "archive_index": "https://arquivo.pt/textsearch?versionHistory=rainbet.com%2Fcasino%2Foriginals%2Fplinko&maxItems=50",
+  "captures": [
+    {
+      "capture_utc": "2025-03-05T09:04:57Z",
+      "archive": "https://arquivo.pt/wayback/20250305090457/https://rainbet.com/casino/originals/plinko",
+      "original_file": "https://arquivo.pt/noFrame/replay/20250305090457id_/https://rainbet.com/casino/originals/plinko",
+      "archive_sha1_base32": "DBTW2VXBXV7JQQ7Y5PE3H3IH3AH6XNRP",
+      "sha256": "ab84fe1d42d31347aa676d05bb2f5d589899a52a54d249720fa7ed685508f344",
+      "byte_count": 588079,
+      "risk_selector_text": "Risk Low Medium High Number of Rows"
+    },
+    {
+      "capture_utc": "2025-09-02T16:02:54Z",
+      "archive": "https://arquivo.pt/wayback/20250902160254/https://rainbet.com/casino/originals/plinko",
+      "original_file": "https://arquivo.pt/noFrame/replay/20250902160254id_/https://rainbet.com/casino/originals/plinko",
+      "archive_sha1_base32": "3QKJITD7KJOGWUAZTSWNYQUJ5ENB37UJ",
+      "sha256": "296eb5c3b1e08c4b5c618bc1fb346eee92b18228ba31bd84c7ca99774dd3f0b4",
+      "byte_count": 658238,
+      "telegram_link": "https://t.me/rainbetcom",
+      "plinko_instructions_excerpt": "In Rain Mode, the excitement levels up with stacking multipliers and a max payout of 10,000x.",
+      "lucky_wins_rank": 3,
+      "archived_bet": {
+        "id": "4c3dd3f8-4ee9-4465-8ec5-609a0c927790",
+        "timestamp": "2025-07-25T18:45:21Z",
+        "currency": "USD",
+        "currency_amount": 0.3,
+        "multiplier": 10000,
+        "currency_payout": 3000
+      },
+      "rain_mode_multiplier_description_excerpt": "Multipliers stack 10,000 max."
+    },
+    {
+      "capture_utc": "2025-12-25T08:11:41Z",
+      "archive": "https://arquivo.pt/wayback/20251225081141/https://rainbet.com/casino/originals/plinko",
+      "original_file": "https://arquivo.pt/noFrame/replay/20251225081141id_/https://rainbet.com/casino/originals/plinko",
+      "archive_sha1_base32": "PJA7ZZ26O7AQ5FK2R2WHXA5VKJJWT6XQ",
+      "sha256": "338cf5ef3d34cb4168f039cb9ba98a56dcdfdefd1990fa924051cc2051e93f94",
+      "byte_count": 328089,
+      "same_rain_instruction_as_september": true,
+      "same_tooltip_excerpt_as_september": true
+    }
+  ],
+  "public_bet": {
+    "bet_id": "4c3dd3f8-4ee9-4465-8ec5-609a0c927790",
+    "date_shown": "2025-07-25",
+    "mode": "rain",
+    "rows": 16,
+    "amount_usd": "0.30",
+    "displayed_multiplier": 10000,
+    "payout_usd": "3000.00",
+    "replay_inputs": {
+      "server_seed": "f8362618b5b88cea764e3898baa60292afa816ad0c65b7d834a00c5b147e3ac8",
+      "server_seed_hash": "6aa2cde1a8e02316d97e75d9b95879a959484ca9c00e6d3e94a1de669a52d77e",
+      "client_seed": "BACEY2FLPR",
+      "nonce": 43956
+    }
+  },
+  "result_page": "https://rainbet.com/casino/originals/plinko?modal=bet&tab=result&betId=4c3dd3f8-4ee9-4465-8ec5-609a0c927790",
+  "fairness_page": "https://rainbet.com/casino/originals/plinko?modal=bet&tab=fair&betId=4c3dd3f8-4ee9-4465-8ec5-609a0c927790",
+  "provenance": "Transcribed from the public bet and fairness panels. The September archive preserves the date, ID, stake, multiplier and payout. The live panels showed the mode, row count and revealed inputs. The individual drops are calculated.",
+  "current_configuration_captured": "2026-12-11",
+  "calendar_days_between_announcement_and_capture": 507,
+  "verifier_observation": {
+    "reviewed": "2026-12-12",
+    "url": "https://rainbet.com/provably-fair/game-verifier/plinko",
+    "entry": "Verify Outcome from the archived July bet’s current fairness panel",
+    "source_selected": "Before Mar 26, 2026",
+    "outcome_display": "0.2x",
+    "note": "Source selector changed to a single-path example. The scope of that selector is unclear. We used the game simulation helper for the separate reconstruction."
+  },
+  "wayback_index_only": [
+    "https://web.archive.org/web/20250712185152/https://rainbet.com/casino/originals/plinko",
+    "https://web.archive.org/web/20250724094958/https://rainbet.com/casino/originals/plinko"
+  ],
+  "promotion_context": {
+    "x": "https://x.com/rainbetcom/status/1949407917062631873",
+    "published": "2025-07-27T09:54:00.000Z",
+    "forum": "https://bitcointalk.org/index.php?topic=5479271.780#msg65629429"
+  }
+}

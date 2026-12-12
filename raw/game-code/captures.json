@@ -1,0 +1,26 @@
+[
+  {
+    "path": "raw/game-code/2uiwtfi377v2_.js.txt",
+    "url": "https://rainbet.com/_next/static/chunks/2uiwtfi377v2_.js",
+    "captured_utc": "2026-12-11T14:38:49.329523+00:00",
+    "status": 200,
+    "bytes": 13512,
+    "sha256": "dc2c90697c08b2f88ec67f51926679b8767b7c7e6d629f38a397daf0e880d6fb"
+  },
+  {
+    "path": "raw/game-code/095qsbg782oet.js.txt",
+    "url": "https://rainbet.com/_next/static/chunks/095qsbg782oet.js",
+    "captured_utc": "2026-12-11T14:42:40.465457+00:00",
+    "status": 200,
+    "bytes": 45328,
+    "sha256": "87584a96dce858138d3995c12482f13a4a04d0a528916078f78fab3387b1a424"
+  },
+  {
+    "path": "raw/game-code/3y82mfbz73fkf.js.txt",
+    "url": "https://rainbet.com/_next/static/chunks/3y82mfbz73fkf.js",
+    "captured_utc": "2026-12-11T14:32:03.886704+00:00",
+    "status": 200,
+    "bytes": 25506,
+    "sha256": "143c1e2d631a9e54cf2e13b142a3c10eaf9ee9fa08a9e571558cec71b3fdd6d3"
+  }
+]

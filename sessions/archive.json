@@ -1,0 +1,33 @@
+{
+  "sha256": "7429c5315d147d84da066a1303ba89d13168e723bf65387336756ea89bdeb452",
+  "bytes": 562733,
+  "validated_checksum_entries": 39,
+  "validated_manifest_entries": 38,
+  "inputs": [
+    {
+      "path": "raw/capture/rainbet-plinko-part0.json",
+      "bytes": 5638,
+      "sha256": "01b7f0792f305d622837588937add291c991e6e29620f040ebc469247c2c6c1f"
+    },
+    {
+      "path": "raw/capture/rainbet-plinko-part2-2026-12-11T14-41-46-957Z.json",
+      "bytes": 1350163,
+      "sha256": "6a7337717df6186b1509a700ce1d2d18189b78589c85802bf2b9ce711b0647b3"
+    },
+    {
+      "path": "raw/game-code/095qsbg782oet.js",
+      "bytes": 45328,
+      "sha256": "87584a96dce858138d3995c12482f13a4a04d0a528916078f78fab3387b1a424"
+    },
+    {
+      "path": "raw/game-code/2uiwtfi377v2_.js",
+      "bytes": 13512,
+      "sha256": "dc2c90697c08b2f88ec67f51926679b8767b7c7e6d629f38a397daf0e880d6fb"
+    },
+    {
+      "path": "raw/seeds/revealed-seed-2026-12-11.json",
+      "bytes": 381,
+      "sha256": "4163f007ede039200aaced9621782dff3946cf5791f50ace7491735cf6cbffd2"
+    }
+  ]
+}

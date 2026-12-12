@@ -1,0 +1,55 @@
+[
+  {
+    "path": "evidence/screenshots/rules.png",
+    "captured": "2026-12-12",
+    "original_sha256": "194ba3675729a3ac5e6380321f7f54c50ab9a14d0ca5adc0250e88abf4ee0a29",
+    "removed_chunks": [
+      "eXIf",
+      "iTXt"
+    ],
+    "public_sha256": "2e5e9139582a00297b9e9165577a8c4c8a89f58a02d663d637ae01eaab537d3b",
+    "idat_sha256": "6aab270335e79bb6e7f5d9b7eee46814259d9a6fc5ce664d6fd8f39f7e52d3ba"
+  },
+  {
+    "path": "evidence/screenshots/lucky-wins.png",
+    "captured": "2026-12-12",
+    "original_sha256": "f2a57b54b8fa841df99b5c7394357122966fabd069f5bfaff0e8723ba01999de",
+    "removed_chunks": [
+      "eXIf",
+      "iTXt"
+    ],
+    "public_sha256": "1c0205ef71db70162d6743e122af271310b9975768502c3ce82aacaecd3b8aa9",
+    "idat_sha256": "1f6cae991889d7d51f18b590981a5f92e1580d6bef85928342f8e1fba6ade39e"
+  },
+  {
+    "path": "evidence/screenshots/description.png",
+    "captured": "2026-12-12",
+    "original_sha256": "3cb9fe57c008ecb9a427f9ec8d1bf14f6aa6cb984363a46e1208f3a4090911bc",
+    "removed_chunks": [
+      "eXIf",
+      "iTXt"
+    ],
+    "public_sha256": "ef0b0ed5c3dd4c5a3cdd2210002e29fbd79e6a05a50cd33ad9cc144f33328c47",
+    "idat_sha256": "e015c6846e9beb12718621b409cbd7b4b06ab319d51e5d7b0d39478b0295402e"
+  },
+  {
+    "path": "evidence/screenshots/tooltip.jpg",
+    "captured": "2026-12-12",
+    "original_sha256": "8edd323d63714287c4978273ff8311ad97bcb2388fb57290df800a59c27f9098",
+    "removed_segments": [],
+    "public_sha256": "8edd323d63714287c4978273ff8311ad97bcb2388fb57290df800a59c27f9098",
+    "width": 816,
+    "height": 222,
+    "scan_sha256": "7392b48324f0eb530b65e7682d6aa585022a7ff9c7adee000e50ea63c1b87873"
+  },
+  {
+    "path": "evidence/screenshots/instructions.jpg",
+    "captured": "2026-12-12",
+    "original_sha256": "7c7d5b59b3bdca4187b1b9f5097763679ef53e0368c09c26f52a7fb670574873",
+    "removed_segments": [],
+    "public_sha256": "7c7d5b59b3bdca4187b1b9f5097763679ef53e0368c09c26f52a7fb670574873",
+    "width": 464,
+    "height": 409,
+    "scan_sha256": "a0d02818c775727a67f76071227c7f8c5dc241c79ccd02c7772b3495b5dc9c14"
+  }
+]

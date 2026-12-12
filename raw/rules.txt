@@ -1,0 +1,14 @@
+Captured in Brave 2026-12-11 from https://rainbet.com/casino/originals/plinko (Info → Rules).
+Drop a ball onto a board filled with pegs and watch it bounce its way down where it lands determines your multiplier on your bet.
+In Rain Mode, the excitement levels up with stacking multipliers and a max payout of 10,000x.
+Min Bet Amount $0.10
+Max Bet Amount $2,000.00
+RTP
+This is the theoretical return-to-player based on billions of rounds played.
+Low 99.00%
+Medium 99.00%
+High 99.00%
+Rain 96.00%
+Max Payout $1,000,000.00
+
+Rain bucket tooltip (16 rows, index4): Rain Multiplier Bucket. A random multiplier will be picked between 2-100x and the ball will fall again. Multipliers stack 10,000 max. Win Chance 2.777%.

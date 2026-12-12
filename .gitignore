@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env*
+node_modules/
+*.zip
+*.har
+*.log
+*.key
+*.pem
+*.sqlite*
+raw/capture/
+raw/wallet/
+raw/seeds/
+rainbet-evidence/
+private/

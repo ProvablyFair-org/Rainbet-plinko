@@ -1,0 +1,136 @@
+{
+  "results_before_version_change": 5,
+  "bet_id": "9175cbbe-38b5-4494-97ca-cb653726ebd6",
+  "method": "SHA-256 simulation helper, module 166934, with captured table and wheel",
+  "server_seed_hash_matches": true,
+  "reconstructed_drops": [
+    {
+      "index": 0,
+      "path": "0110010010000000",
+      "bucket_index": 4,
+      "kind": "rain",
+      "wheel_ticket": 91844,
+      "factor": "13",
+      "before_any_limit": "13",
+      "simulator_running_multiplier": "13"
+    },
+    {
+      "index": 1,
+      "path": "1101111111010101",
+      "bucket_index": 12,
+      "kind": "rain",
+      "wheel_ticket": 99298,
+      "factor": "50",
+      "before_any_limit": "650",
+      "simulator_running_multiplier": "650"
+    },
+    {
+      "index": 2,
+      "path": "0000000010000001",
+      "bucket_index": 2,
+      "kind": "ordinary",
+      "wheel_ticket": null,
+      "factor": "22",
+      "before_any_limit": "14300",
+      "simulator_running_multiplier": "10000"
+    }
+  ],
+  "first_crossing": "ordinary",
+  "before_any_limit": "14300",
+  "displayed_multiplier_reproduced": "10000",
+  "displayed_payout_usd_reproduced": "500000",
+  "distinguishes_stopping_rules": false,
+  "july_2025": {
+    "bet_id": "4c3dd3f8-4ee9-4465-8ec5-609a0c927790",
+    "date_shown": "2025-07-25",
+    "method": "SHA-256 simulation helper, module 166934, with the 16-row Rain table and wheel captured in December 2026",
+    "scope": "This reconstruction cannot establish which paytable or routine Rainbet used in July 2025.",
+    "server_seed_hash_matches": true,
+    "reconstructed_drops": [
+      {
+        "index": 0,
+        "path": "1111000000000000",
+        "bucket_index": 4,
+        "kind": "rain",
+        "wheel_ticket": 17274,
+        "factor": "2",
+        "before_any_limit": "2",
+        "simulator_running_multiplier": "2"
+      },
+      {
+        "index": 1,
+        "path": "1100000001100000",
+        "bucket_index": 4,
+        "kind": "rain",
+        "wheel_ticket": 96549,
+        "factor": "18",
+        "before_any_limit": "36",
+        "simulator_running_multiplier": "36"
+      },
+      {
+        "index": 2,
+        "path": "0101000000100001",
+        "bucket_index": 4,
+        "kind": "rain",
+        "wheel_ticket": 93766,
+        "factor": "15",
+        "before_any_limit": "540",
+        "simulator_running_multiplier": "540"
+      },
+      {
+        "index": 3,
+        "path": "0000000000010100",
+        "bucket_index": 2,
+        "kind": "ordinary",
+        "wheel_ticket": null,
+        "factor": "22",
+        "before_any_limit": "11880",
+        "simulator_running_multiplier": "10000"
+      }
+    ],
+    "first_crossing": "ordinary",
+    "before_any_limit": "11880",
+    "displayed_amount_usd": "0.30",
+    "before_any_limit_usd": "3564",
+    "displayed_multiplier_reproduced": "10000",
+    "displayed_payout_usd_reproduced": "3000",
+    "distinguishes_stopping_rules": false
+  },
+  "leaderboard_recorded_drops": [
+    {
+      "bet_id": "164cd122-170a-4203-9ae9-7376145cf784",
+      "first_crossing": "ordinary",
+      "last_drop_kind": "ordinary",
+      "before_any_limit": "38000",
+      "recorded_final_multiplier": "10000"
+    },
+    {
+      "bet_id": "26d10d1e-9713-4997-928f-1e29b01d1931",
+      "first_crossing": "rain",
+      "last_drop_kind": "rain",
+      "before_any_limit": "11700",
+      "recorded_final_multiplier": "10000"
+    },
+    {
+      "bet_id": "8277cd1c-1666-4de2-a761-f91b03abd32f",
+      "first_crossing": "ordinary",
+      "last_drop_kind": "ordinary",
+      "before_any_limit": "10560",
+      "recorded_final_multiplier": "10000"
+    },
+    {
+      "bet_id": "9047a2b1-c929-4a47-ba76-c80b176e194a",
+      "first_crossing": "rain",
+      "last_drop_kind": "rain",
+      "before_any_limit": "14000",
+      "recorded_final_multiplier": "10000"
+    },
+    {
+      "bet_id": "9175cbbe-38b5-4494-97ca-cb653726ebd6",
+      "first_crossing": "ordinary",
+      "last_drop_kind": "ordinary",
+      "before_any_limit": "14300",
+      "recorded_final_multiplier": "10000"
+    }
+  ]
+}

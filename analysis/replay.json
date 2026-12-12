@@ -1,0 +1,279 @@
+{
+  "rounds": 2227,
+  "matched": 2227,
+  "excluded": 23,
+  "commitment_matches": true,
+  "by_mode": {
+    "high": 450,
+    "low": 427,
+    "medium": 450,
+    "rain": 900
+  },
+  "stake_total": "222.7",
+  "payout_total": "202.43",
+  "rain": {
+    "rounds": 900,
+    "bonus_rounds": 49,
+    "bonus_spins": 54,
+    "double_bonus_rounds": 5,
+    "max_running_multiplier": "150",
+    "max_final_multiplier": "45",
+    "at_or_above_10000": 0,
+    "stake_total": "90",
+    "payout_total": "77.27"
+  },
+  "settings": [
+    {
+      "risk": "high",
+      "rows": 8,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "3.92"
+    },
+    {
+      "risk": "high",
+      "rows": 9,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "8.1"
+    },
+    {
+      "risk": "high",
+      "rows": 10,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "5.06"
+    },
+    {
+      "risk": "high",
+      "rows": 11,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "4.26"
+    },
+    {
+      "risk": "high",
+      "rows": 12,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "3.9"
+    },
+    {
+      "risk": "high",
+      "rows": 13,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "2.78"
+    },
+    {
+      "risk": "high",
+      "rows": 14,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "3.09"
+    },
+    {
+      "risk": "high",
+      "rows": 15,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "3.88"
+    },
+    {
+      "risk": "high",
+      "rows": 16,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "3.96"
+    },
+    {
+      "risk": "low",
+      "rows": 8,
+      "rounds": 27,
+      "stake_total": "2.7",
+      "payout_total": "2.22"
+    },
+    {
+      "risk": "low",
+      "rows": 9,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "4.47"
+    },
+    {
+      "risk": "low",
+      "rows": 10,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "4.82"
+    },
+    {
+      "risk": "low",
+      "rows": 11,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "5.23"
+    },
+    {
+      "risk": "low",
+      "rows": 12,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "5.28"
+    },
+    {
+      "risk": "low",
+      "rows": 13,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "4.7"
+    },
+    {
+      "risk": "low",
+      "rows": 14,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "5.27"
+    },
+    {
+      "risk": "low",
+      "rows": 15,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "4.79"
+    },
+    {
+      "risk": "low",
+      "rows": 16,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "4.89"
+    },
+    {
+      "risk": "medium",
+      "rows": 8,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "3.91"
+    },
+    {
+      "risk": "medium",
+      "rows": 9,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "5.54"
+    },
+    {
+      "risk": "medium",
+      "rows": 10,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "6.32"
+    },
+    {
+      "risk": "medium",
+      "rows": 11,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "4.12"
+    },
+    {
+      "risk": "medium",
+      "rows": 12,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "4.72"
+    },
+    {
+      "risk": "medium",
+      "rows": 13,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "4.9"
+    },
+    {
+      "risk": "medium",
+      "rows": 14,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "5.77"
+    },
+    {
+      "risk": "medium",
+      "rows": 15,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "4.75"
+    },
+    {
+      "risk": "medium",
+      "rows": 16,
+      "rounds": 50,
+      "stake_total": "5",
+      "payout_total": "4.51"
+    },
+    {
+      "risk": "rain",
+      "rows": 8,
+      "rounds": 100,
+      "stake_total": "10",
+      "payout_total": "7.06"
+    },
+    {
+      "risk": "rain",
+      "rows": 9,
+      "rounds": 100,
+      "stake_total": "10",
+      "payout_total": "7.73"
+    },
+    {
+      "risk": "rain",
+      "rows": 10,
+      "rounds": 100,
+      "stake_total": "10",
+      "payout_total": "9.41"
+    },
+    {
+      "risk": "rain",
+      "rows": 11,
+      "rounds": 100,
+      "stake_total": "10",
+      "payout_total": "5.39"
+    },
+    {
+      "risk": "rain",
+      "rows": 12,
+      "rounds": 100,
+      "stake_total": "10",
+      "payout_total": "12.42"
+    },
+    {
+      "risk": "rain",
+      "rows": 13,
+      "rounds": 100,
+      "stake_total": "10",
+      "payout_total": "9.33"
+    },
+    {
+      "risk": "rain",
+      "rows": 14,
+      "rounds": 100,
+      "stake_total": "10",
+      "payout_total": "7.47"
+    },
+    {
+      "risk": "rain",
+      "rows": 15,
+      "rounds": 100,
+      "stake_total": "10",
+      "payout_total": "8.58"
+    },
+    {
+      "risk": "rain",
+      "rows": 16,
+      "rounds": 100,
+      "stake_total": "10",
+      "payout_total": "9.88"
+    }
+  ]
+}

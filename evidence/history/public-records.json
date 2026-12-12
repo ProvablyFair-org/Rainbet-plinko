@@ -1,0 +1,191 @@
+{
+  "observed": "2026-12-11",
+  "source": "https://rainbet.com/casino/originals/plinko",
+  "verifier": "https://rainbet.com/provably-fair/game-verifier/plinko",
+  "current_logic_since_utc": "2026-03-26T18:00:00Z",
+  "recorded_drops_source": "GET https://services.rainbet.com/v1/public/game-results/{bet_id}, read-only, 11 December 2026. Each drop is Rainbet's own settled record: bucket index from zero, Rain factor (rouletteMultiplier) or ordinary factor (bucketMultiplier), and the running multiplier as Rainbet recorded it.",
+  "records": [
+    {
+      "bet_id": "164cd122-170a-4203-9ae9-7376145cf784",
+      "date_shown": "2025-12-09",
+      "mode": "rain",
+      "rows": 16,
+      "displayed_multiplier": 10000,
+      "server_seed_revealed": false,
+      "recorded_final_multiplier": 10000,
+      "recorded_drops": [
+        {
+          "index": 0,
+          "bucket_index": 12,
+          "kind": "rain",
+          "factor": 4,
+          "recorded_running_multiplier": 4
+        },
+        {
+          "index": 1,
+          "bucket_index": 12,
+          "kind": "rain",
+          "factor": 19,
+          "recorded_running_multiplier": 76
+        },
+        {
+          "index": 2,
+          "bucket_index": 0,
+          "kind": "ordinary",
+          "factor": 500,
+          "recorded_running_multiplier": 38000
+        }
+      ]
+    },
+    {
+      "bet_id": "26d10d1e-9713-4997-928f-1e29b01d1931",
+      "date_shown": "2025-12-09",
+      "mode": "rain",
+      "rows": 8,
+      "displayed_multiplier": 10000,
+      "server_seed_revealed": false,
+      "recorded_final_multiplier": 10000,
+      "recorded_drops": [
+        {
+          "index": 0,
+          "bucket_index": 7,
+          "kind": "rain",
+          "factor": 9,
+          "recorded_running_multiplier": 9
+        },
+        {
+          "index": 1,
+          "bucket_index": 7,
+          "kind": "rain",
+          "factor": 13,
+          "recorded_running_multiplier": 117
+        },
+        {
+          "index": 2,
+          "bucket_index": 1,
+          "kind": "rain",
+          "factor": 100,
+          "recorded_running_multiplier": 10000
+        }
+      ]
+    },
+    {
+      "bet_id": "8277cd1c-1666-4de2-a761-f91b03abd32f",
+      "date_shown": "2026-03-25",
+      "mode": "rain",
+      "rows": 16,
+      "displayed_multiplier": 10000,
+      "server_seed_revealed": false,
+      "recorded_final_multiplier": 10000,
+      "recorded_drops": [
+        {
+          "index": 0,
+          "bucket_index": 12,
+          "kind": "rain",
+          "factor": 8,
+          "recorded_running_multiplier": 8
+        },
+        {
+          "index": 1,
+          "bucket_index": 4,
+          "kind": "rain",
+          "factor": 5,
+          "recorded_running_multiplier": 40
+        },
+        {
+          "index": 2,
+          "bucket_index": 4,
+          "kind": "rain",
+          "factor": 6,
+          "recorded_running_multiplier": 240
+        },
+        {
+          "index": 3,
+          "bucket_index": 12,
+          "kind": "rain",
+          "factor": 2,
+          "recorded_running_multiplier": 480
+        },
+        {
+          "index": 4,
+          "bucket_index": 14,
+          "kind": "ordinary",
+          "factor": 22,
+          "recorded_running_multiplier": 10560
+        }
+      ]
+    },
+    {
+      "bet_id": "9047a2b1-c929-4a47-ba76-c80b176e194a",
+      "date_shown": "2026-03-06",
+      "mode": "rain",
+      "rows": 16,
+      "displayed_multiplier": 10000,
+      "server_seed_revealed": false,
+      "recorded_final_multiplier": 10000,
+      "recorded_drops": [
+        {
+          "index": 0,
+          "bucket_index": 4,
+          "kind": "rain",
+          "factor": 100,
+          "recorded_running_multiplier": 100
+        },
+        {
+          "index": 1,
+          "bucket_index": 4,
+          "kind": "rain",
+          "factor": 4,
+          "recorded_running_multiplier": 400
+        },
+        {
+          "index": 2,
+          "bucket_index": 12,
+          "kind": "rain",
+          "factor": 35,
+          "recorded_running_multiplier": 10000
+        }
+      ]
+    },
+    {
+      "bet_id": "9175cbbe-38b5-4494-97ca-cb653726ebd6",
+      "date_shown": "2025-09-22",
+      "mode": "rain",
+      "rows": 16,
+      "displayed_multiplier": 10000,
+      "server_seed_revealed": true,
+      "replay_inputs": {
+        "server_seed": "78c1b7b9570125807681253799d13b9aa46e177ed9f936ccd815aa17bc46d6f3",
+        "server_seed_hash": "134973d4282d87c3fff81be217c756e5a45c94f751065d1e5435340f1b1adca9",
+        "client_seed": "nfJL2aWnTxYV1E9N",
+        "nonce": 34895,
+        "displayed_amount_usd": "50.00",
+        "displayed_payout_usd": "500000.00"
+      },
+      "recorded_final_multiplier": 10000,
+      "recorded_drops": [
+        {
+          "index": 0,
+          "bucket_index": 4,
+          "kind": "rain",
+          "factor": 13,
+          "recorded_running_multiplier": 13
+        },
+        {
+          "index": 1,
+          "bucket_index": 12,
+          "kind": "rain",
+          "factor": 50,
+          "recorded_running_multiplier": 650
+        },
+        {
+          "index": 2,
+          "bucket_index": 2,
+          "kind": "ordinary",
+          "factor": 22,
+          "recorded_running_multiplier": 10000
+        }
+      ]
+    }
+  ]
+}

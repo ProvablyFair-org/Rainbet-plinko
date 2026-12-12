@@ -1,0 +1,180 @@
+{
+  "as_of": "2026-12-12",
+  "original_lead": "https://provably-fair.com/audits/rainbet",
+  "game_url": "https://rainbet.com/casino/originals/plinko",
+  "verifier_url": "https://rainbet.com/provably-fair/game-verifier/plinko",
+  "verifier_current_logic_since_utc": "2026-03-26T18:00:00Z",
+  "launch_announcement": "https://t.me/Rainbetcom/310",
+  "archive_sources": [
+    "https://arquivo.pt/noFrame/replay/20250305090457id_/https://rainbet.com/casino/originals/plinko",
+    "https://arquivo.pt/noFrame/replay/20250902160254id_/https://rainbet.com/casino/originals/plinko",
+    "https://arquivo.pt/noFrame/replay/20251225081141id_/https://rainbet.com/casino/originals/plinko"
+  ],
+  "historical_bet_urls": [
+    "https://rainbet.com/casino/originals/plinko?modal=bet&tab=result&betId=4c3dd3f8-4ee9-4465-8ec5-609a0c927790",
+    "https://rainbet.com/casino/originals/plinko?modal=bet&tab=result&betId=164cd122-170a-4203-9ae9-7376145cf784",
+    "https://rainbet.com/casino/originals/plinko?modal=bet&tab=result&betId=26d10d1e-9713-4997-928f-1e29b01d1931",
+    "https://rainbet.com/casino/originals/plinko?modal=bet&tab=result&betId=8277cd1c-1666-4de2-a761-f91b03abd32f",
+    "https://rainbet.com/casino/originals/plinko?modal=bet&tab=result&betId=9047a2b1-c929-4a47-ba76-c80b176e194a",
+    "https://rainbet.com/casino/originals/plinko?modal=bet&tab=result&betId=9175cbbe-38b5-4494-97ca-cb653726ebd6"
+  ],
+  "private_archive_sha256": "7429c5315d147d84da066a1303ba89d13168e723bf65387336756ea89bdeb452",
+  "date_note": "Input dates identify when we captured or reviewed each item.",
+  "inputs": [
+    {
+      "path": "evidence/history/launch.json",
+      "bytes": 4681,
+      "sha256": "6ba8f15fd244668990bb76e9ee1d384610152dfbf832131e531f63e92b945fce",
+      "date": "2026-12-12",
+      "url": "https://t.me/Rainbetcom/310",
+      "description": "Launch post, archived pages and July bet panel transcription"
+    },
+    {
+      "path": "evidence/history/public-records.json",
+      "bytes": 5235,
+      "sha256": "72bc4c3a7dd1da2a6ba41ea856d98c0795b167e49d6782121f10fd5b40566358",
+      "date": "2026-12-11",
+      "url": "https://rainbet.com/casino/originals/plinko",
+      "description": "Five public bet panel transcriptions with Rainbet’s recorded drops"
+    },
+    {
+      "path": "evidence/screenshots/description.png",
+      "bytes": 455536,
+      "sha256": "ef0b0ed5c3dd4c5a3cdd2210002e29fbd79e6a05a50cd33ad9cc144f33328c47",
+      "date": "2026-12-12",
+      "url": "https://rainbet.com/casino/originals/plinko",
+      "description": "Plinko Description showing Rain’s 10,000× maximum"
+    },
+    {
+      "path": "evidence/screenshots/instructions.jpg",
+      "bytes": 18337,
+      "sha256": "7c7d5b59b3bdca4187b1b9f5097763679ef53e0368c09c26f52a7fb670574873",
+      "date": "2026-12-12",
+      "url": "https://rainbet.com/casino/originals/plinko",
+      "description": "Plinko Rules stating a maximum Rain payout of 10,000×"
+    },
+    {
+      "path": "evidence/screenshots/lucky-wins.png",
+      "bytes": 456034,
+      "sha256": "1c0205ef71db70162d6743e122af271310b9975768502c3ce82aacaecd3b8aa9",
+      "date": "2026-12-12",
+      "url": "https://rainbet.com/casino/originals/plinko",
+      "description": "Plinko Lucky Wins showing five 10,000× results"
+    },
+    {
+      "path": "evidence/screenshots/metadata.json",
+      "bytes": 2082,
+      "sha256": "54806f6fb44f2e4fb913df91915c4d902918419eacb12f7eed8d1dbb25cc5efa",
+      "date": "2026-12-12",
+      "url": "https://rainbet.com/casino/originals/plinko",
+      "description": "Image provenance and metadata removal"
+    },
+    {
+      "path": "evidence/screenshots/rules.png",
+      "bytes": 350652,
+      "sha256": "2e5e9139582a00297b9e9165577a8c4c8a89f58a02d663d637ae01eaab537d3b",
+      "date": "2026-12-12",
+      "url": "https://rainbet.com/casino/originals/plinko",
+      "description": "Plinko Rules showing 96% for Rain and the cash maximum"
+    },
+    {
+      "path": "evidence/screenshots/tooltip.jpg",
+      "bytes": 23567,
+      "sha256": "8edd323d63714287c4978273ff8311ad97bcb2388fb57290df800a59c27f9098",
+      "date": "2026-12-12",
+      "url": "https://rainbet.com/casino/originals/plinko",
+      "description": "Rain bucket tooltip on 16 rows showing repeat drops and the stacking limit"
+    },
+    {
+      "path": "evidence/verifier/plinko-published.ts.txt",
+      "bytes": 10214,
+      "sha256": "92ee5d39a6f78541b42ea7c358ddc2f379993542d9e91a2d770356987aea064e",
+      "date": "2026-12-11",
+      "url": "https://rainbet.com/provably-fair/game-verifier/plinko",
+      "description": "Published verifier example"
+    },
+    {
+      "path": "raw/events.ndjson",
+      "bytes": 406870,
+      "sha256": "a26c3f26015bdb60f13f8b4aa7db0419d6dbab995c1f1e8a2dd7649c240c5676",
+      "date": "2026-12-11",
+      "url": null,
+      "description": "Retained fields from Plinko requests and responses"
+    },
+    {
+      "path": "raw/game-code/095qsbg782oet.js.txt",
+      "url": "https://rainbet.com/_next/static/chunks/095qsbg782oet.js",
+      "captured_utc": "2026-12-11T14:42:40.465457+00:00",
+      "status": 200,
+      "bytes": 45328,
+      "sha256": "87584a96dce858138d3995c12482f13a4a04d0a528916078f78fab3387b1a424",
+      "description": "Second copy of the tables and wheel"
+    },
+    {
+      "path": "raw/game-code/2uiwtfi377v2_.js.txt",
+      "url": "https://rainbet.com/_next/static/chunks/2uiwtfi377v2_.js",
+      "captured_utc": "2026-12-11T14:38:49.329523+00:00",
+      "status": 200,
+      "bytes": 13512,
+      "sha256": "dc2c90697c08b2f88ec67f51926679b8767b7c7e6d629f38a397daf0e880d6fb",
+      "description": "Tables, wheel and game routines"
+    },
+    {
+      "path": "raw/game-code/3y82mfbz73fkf.js.txt",
+      "url": "https://rainbet.com/_next/static/chunks/3y82mfbz73fkf.js",
+      "captured_utc": "2026-12-11T14:32:03.886704+00:00",
+      "status": 200,
+      "bytes": 25506,
+      "sha256": "143c1e2d631a9e54cf2e13b142a3c10eaf9ee9fa08a9e571558cec71b3fdd6d3",
+      "description": "Plinko disclosure values"
+    },
+    {
+      "path": "raw/game-code/captures.json",
+      "bytes": 921,
+      "sha256": "99902a906899737a5e11ac049ad3a072d8fcb4b75cf35582c7965488c1f39ca2",
+      "date": "2026-12-11",
+      "url": "https://rainbet.com/casino/originals/plinko",
+      "description": "First-party asset retrieval metadata"
+    },
+    {
+      "path": "raw/game-description.txt",
+      "bytes": 401,
+      "sha256": "0ad9837d32e3e02b23051e14b550379b10de0c3636bac1ee7d99e7bea2e45fb5",
+      "date": "2026-12-12",
+      "url": "https://rainbet.com/casino/originals/plinko",
+      "description": "Public maximum payout excerpt and summary"
+    },
+    {
+      "path": "raw/rules.txt",
+      "bytes": 714,
+      "sha256": "4e15d8eb80c08d9d8df1d40fe5c26082cfa8900c15b800f9c5a611c834d594b4",
+      "date": "2026-12-11",
+      "url": "https://rainbet.com/casino/originals/plinko",
+      "description": "Rules and a Rain bucket tooltip transcribed in Brave"
+    },
+    {
+      "path": "raw/ui-tables.json",
+      "bytes": 3209,
+      "sha256": "5d8c5df890554924d82f6fcdf5d08e03c4a0016a4bc8fa1c7f48513d87b0ee04",
+      "date": "2026-12-11",
+      "url": "https://rainbet.com/casino/originals/plinko",
+      "description": "Rendered bucket values for all 36 configurations"
+    },
+    {
+      "path": "sessions/archive.json",
+      "bytes": 1069,
+      "sha256": "46e45b838c9fb8362dd99a6a3296962a0651d6fc29baeeece6685d1b8eac9324",
+      "date": "2026-12-11",
+      "url": null,
+      "description": "Private recording digest and input inventory"
+    },
+    {
+      "path": "sessions/plinko.json",
+      "bytes": 569,
+      "sha256": "838af5fa5b1cf63112b9883761e19d1c55265ee748498ba80d6e2733b065d12d",
+      "date": "2026-12-11",
+      "url": null,
+      "description": "Retired fairness inputs and nonce checkpoints"
+    }
+  ]
+}
